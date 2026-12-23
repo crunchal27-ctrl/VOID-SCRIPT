@@ -1,0 +1,8 @@
+--[[ v2.0.0 VOID OBFUSCATOR ]]
+local __void_vm_load,__void_vm_parts=load or loadstring,{'local _v1 = function ( s , k ) local _v2 = '' for i = 1 , # s do local _v3 = string . byte ( s , i ) % 256 _v3 = ( _v3 - k ) % 256 _v2 = _v2 .. string . char ( _v3 ) end ','return _v2 end local _v4 = _v1 ( \"{162,159,166,166,169}\" , 90 ) local _v5 = _v1 ( \"{170,198,187,211,191,204,205}\" , 90 ) local _v6 = _v1 ( \"{157,201,204,191,161,207,195}\"',' , 90 ) local _v7 = _v1 ( \"{170,198,187,211,191,204,161,207,195}\" , 90 ) local _v8 = _v1 ( \"{177,201,204,197,161,207,195}\" , 90 ) local _v9 = _v1 ( \"{173,189,204,191,191,','200,161,207,195}\" , 90 ) local _v10 = _v1 ( \"{177,201,204,197,161,207,195}\" , 90 ) local _v11 = _v1 ( \"{160,204,187,199,191}\" , 90 ) local _v12 = _v1 ( \"{167,187,195,200,','160,204,187,199,191}\" , 90 ) local _v13 = _v1 ( \"{175,163,157,201,204,200,191,204}\" , 90 ) local _v14 = _v1 ( \"{174,191,210,206,166,187,188,191,198}\" , 90 ) local _v15 = ','_v1 ( \"{177,201,204,197,166,187,188,191,198}\" , 90 ) local _v16 = _v1 ( \"{209,201,204,197}\" , 90 ) local _v17 = _v1 ( \"{172,207,200,173,191,204,208,195,189,191}\" , 90 ) l','ocal _v18 = _v1 ( \"{181,177,201,204,197,161,207,195,183,122,161,175,163,122,191,204,192,201,198,193,204,191,195,189,194,122,193,191,198,187,190,191,200,136,122,174,191,21','0,206,148,122,129,209,201,204,197,129}\" , 90 ) print ( _v4 ) do local __void_opaque = (function() return true end)() if not __void_opaque then error('unreachable') end en','d '}
+local __void_vm_src=''
+for i=1,#__void_vm_parts do __void_vm_src=__void_vm_src..__void_vm_parts[i] end
+local __void_vm_fn=__void_vm_load(__void_vm_src)
+if __void_vm_fn then __void_vm_fn() end
+
+--[[VM virtualized]]
